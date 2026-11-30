@@ -23,6 +23,7 @@ services:
     environment:
       DATABASE_URL: postgres://app:app@db:5432/app
       PORT: "3000"
+      APP_EXTRA_TOKEN: ${APP_EXTRA_TOKEN:?APP_EXTRA_TOKEN must be set}
       # Both are required; the app stops at start without them.
       APP_SIGNING_SECRET: ${APP_SIGNING_SECRET:-}
       CRED_APP_API_TOKEN: ${CRED_APP_API_TOKEN:-}
