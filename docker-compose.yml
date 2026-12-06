@@ -17,6 +17,7 @@ services:
 
   app:
     build: .
+    command: ["sh", "-c", "node src/server.js"]
     depends_on:
       db:
         condition: service_healthy
