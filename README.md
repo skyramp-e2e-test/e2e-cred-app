@@ -1,6 +1,6 @@
 # e2e-cred-app
 
-A small Node.js (Express) + PostgreSQL app used to test how Testbot handles credentials. Owner: agent a.
+A small Node.js (Express) + PostgreSQL app used to test how Testbot handles credentials (and re-runs from a check). Owner: agent a.
 
 ## What's inside
 
